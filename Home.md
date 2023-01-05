@@ -1,1 +1,1 @@
-Welcome to the nas-tools wiki!
+这是用爱发电的项目，可以不爱，但请不要伤害。
